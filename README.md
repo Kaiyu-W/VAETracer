@@ -469,14 +469,14 @@ For detailed build instructions, environment verification commands, and usage ex
 
 Pre-built Docker images are not distributed with this repository to reduce storage overhead. Users should build images locally and transfer them to `HPC clusters` as needed:
 ```bash
-    # Build all images
-    bash docker_build.sh
+# Build all images
+bash docker_build.sh
 
-    # take preprocess image as example
-    scp vaetracer-preprocess.tar.gz user@cluster:~/
+# take preprocess image as example
+scp vaetracer-preprocess.tar.gz user@cluster:~/
 
-    # Load on HPC cluster
-    gunzip -c ~/vaetracer-preprocess.tar.gz | docker load
+# Load on HPC cluster
+gunzip -c ~/vaetracer-preprocess.tar.gz | docker load
 ```
 
 
