@@ -500,5 +500,7 @@ The following publications describe the methods and applications of VAETracer. P
   *VAETracer: Mutation-Guided Lineage Reconstruction and Generational State Inference from scRNA-seq*  
   DOI: [10.64898/2026.01.19.700238](https://www.biorxiv.org/content/10.64898/2026.01.19.700238v1)  
 
+- *Pan, L., Wang, K. & Chen, L. VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq. Nat Commun (2026)*  
+  DOI: [10.1038/s41467-026-78962-3](https://www.nature.com/articles/s41467-026-78962-3)  
 
 For questions, please contact.
